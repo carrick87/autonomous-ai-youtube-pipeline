@@ -1,0 +1,2 @@
+file 'C:/Users/carrick/youtube-automation/assets/branding/intro_visual.mp4'
+file 'C:/Users/carrick/youtube-automation/assets/branding/intro_part2.mp4'

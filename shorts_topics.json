@@ -1,0 +1,128 @@
+[
+  {
+    "id": "shorts_01_barnaby_giant_bubble",
+    "title": "Barnaby Bear's Giant Bubble Pop! 🫧🐻 Sing-Along Cartoon #Shorts",
+    "category": "Funny Character Shorts (25%)",
+    "status": "ready",
+    "scheduled_date": "2026-08-25",
+    "characters": "Barnaby Bear, Bella Bunny",
+    "style": "Bouncy acoustic children's pop, ukulele, cartoon whistle, pop sound effects, cheerful female vocals @ 125 BPM",
+    "lyrics_structure": "[Intro]\nBubble, bubble, in the air!\nBlow a big one, Barnaby Bear! 🫧🐻\n\n[Verse]\nBigger, bigger, round and high,\nFloating up into the sky!\n\n[Chorus]\nPop, pop, bubble trouble!\nDancing in a rainbow puddle!\nPop, pop, giggle and play,\nSing with ToodleToons today! 🎉",
+    "lyra_prompt": "Create an original cheerful children's sing-along song for ages 3–8. Theme: Barnaby Bear blowing a giant funny bubble that pops into rainbow sparkles. Style: Bouncy acoustic children's pop, playful ukulele, cheerful cartoon whistling, rhythmic clapping, bright melodic female vocals. Tempo: 125 BPM. Duration: ~35 to 45 seconds. Clear vocal intelligibility.",
+    "funnel_target_id": "H35xKrvLQEw",
+    "scenes": [
+      {
+        "scene_id": "act1_bubble_blow",
+        "section": "Barnaby Blows Big Bubble",
+        "lyric_display": "Bubble, bubble, in the air!\\nBlow a big one, Barnaby Bear! 🫧",
+        "target_duration_pct": 0.25,
+        "veo_prompt": "Vertical 9:16 3D Pixar cartoon animation. Barnaby Bear in denim overalls blowing through a glowing bubble wand, blowing a giant shimmering rainbow soap bubble that gets bigger and bigger. Cheerful candy meadow, 4k CGI."
+      },
+      {
+        "scene_id": "act2_bubble_float",
+        "section": "Bubble Floats Higher",
+        "lyric_display": "Bigger, bigger, round and high,\\nFloating up into the sky! 🌈",
+        "target_duration_pct": 0.25,
+        "veo_prompt": "Vertical 9:16 3D Pixar cartoon animation. The giant rainbow bubble gently floats up into a sunny blue cartoon sky. Bella Bunny looks up pointing excitedly with big smiling eyes and flapping bunny ears. Bright 3D animation."
+      },
+      {
+        "scene_id": "act3_bubble_pop",
+        "section": "Giant Pop Surprise",
+        "lyric_display": "Pop, pop, bubble trouble!\\nDancing in a rainbow puddle! ✨",
+        "target_duration_pct": 0.25,
+        "veo_prompt": "Vertical 9:16 3D Pixar cartoon animation. The giant bubble gently pops with glittering rainbow star sparkles and colorful party confetti raining down on Barnaby Bear who giggles happily. 4k 3D cartoon."
+      },
+      {
+        "scene_id": "act4_dance_outro",
+        "section": "Grand Sing-Along Dance",
+        "lyric_display": "Pop, pop, giggle and play,\\nSing with ToodleToons today! 🎉🔔",
+        "target_duration_pct": 0.25,
+        "veo_prompt": "Vertical 9:16 3D Pixar cartoon animation. Barnaby Bear and Bella Bunny dancing joyfully together, splashing in glowing cartoon puddles and waving happily at the camera under colorful party balloons. Cheerful ending."
+      }
+    ]
+  },
+  {
+    "id": "shorts_02_toby_rainbow_tunnel",
+    "title": "Toby the Blue Train in the Rainbow Tunnel! 🚂🌈 Sing-Along #Shorts",
+    "category": "Mini Adventures (20%)",
+    "status": "queued",
+    "scheduled_date": "2026-08-26",
+    "characters": "Toby the Train, Bella Bunny",
+    "style": "Upbeat chugga-chugga train rhythm, cheerful brass horns, bouncy glockenspiel, bright vocals @ 130 BPM",
+    "lyrics_structure": "[Intro]\nChoo choo! Here comes the train!\nRolling down the candy lane! 🚂\n\n[Verse]\nRed and yellow, green and bright,\nGoing through the rainbow light!\n\n[Chorus]\nChoo choo, click-clack, happy sound,\nColors spinning all around!\nToot the whistle, one two three,\nRide with Toby and with me! 🎉",
+    "lyra_prompt": "Create an original cheerful children's train sing-along song for ages 3–8. Theme: Toby the Blue Train riding through a magical glowing rainbow tunnel. Style: Upbeat chugga-chugga train rhythm, cheerful brass horns, bouncy glockenspiel, bright warm female vocals. Tempo: 130 BPM. Duration: ~35 to 45 seconds.",
+    "funnel_target_id": "H35xKrvLQEw",
+    "scenes": [
+      {
+        "scene_id": "act1_train_start",
+        "section": "Train Rolls on Tracks",
+        "lyric_display": "Choo choo! Here comes the train!\\nRolling down the candy lane! 🚂",
+        "target_duration_pct": 0.25,
+        "veo_prompt": "Vertical 9:16 3D Pixar cartoon animation. Toby, a friendly cute blue cartoon steam train with big smiling eyes and a golden chimney, rolling along colourful sparkling train tracks through a sunny cartoon valley. 4k CGI."
+      },
+      {
+        "scene_id": "act2_enter_tunnel",
+        "section": "Enter Glowing Tunnel",
+        "lyric_display": "Red and yellow, green and bright,\\nGoing through the rainbow light! 🌈",
+        "target_duration_pct": 0.25,
+        "veo_prompt": "Vertical 9:16 3D Pixar cartoon animation. Toby the Blue Train enters a magical glowing rainbow tunnel with neon archways and twinkling stars floating in the air. 3D cartoon lighting."
+      },
+      {
+        "scene_id": "act3_whistle_puff",
+        "section": "Steam Whistle Celebration",
+        "lyric_display": "Choo choo, click-clack, happy sound,\\nColors spinning all around! ✨",
+        "target_duration_pct": 0.25,
+        "veo_prompt": "Vertical 9:16 3D Pixar cartoon animation. Toby the Blue Train cheerfully puffs heart-shaped and star-shaped colorful steam clouds from his chimney while smiling passengers wave out the windows. 4k CGI."
+      },
+      {
+        "scene_id": "act4_grand_arrival",
+        "section": "Arrival & Subscribe CTA",
+        "lyric_display": "Toot the whistle, one two three,\\nRide with Toby and with me! 🎉🔔",
+        "target_duration_pct": 0.25,
+        "veo_prompt": "Vertical 9:16 3D Pixar cartoon animation. Toby arrives at a sunny fairytale candy station where Bella Bunny and Barnaby Bear are cheering and waving colorful flags. Festive celebration ending."
+      }
+    ]
+  },
+  {
+    "id": "shorts_03_who_made_that_sound",
+    "title": "Guess the Farm Animal Sound! 🐮🐷 Interactive Kids Song #Shorts",
+    "category": "Interactive Guessing Games (20%)",
+    "status": "queued",
+    "scheduled_date": "2026-08-27",
+    "characters": "Barnaby Bear, Farm Animals",
+    "style": "Playful acoustic farm melody, banjo, ukulele, animal call-and-response, joyful vocals @ 120 BPM",
+    "lyrics_structure": "[Intro]\nListen close, what do you hear?\nSomeone's hiding very near! 🌾\n\n[Verse]\nMoo moo moo! Who can it be?\nA spotted cow behind the tree! 🐮\n\n[Chorus]\nOink oink oink! A piglet pink!\nSplashing faster than a wink!\nClap your hands and sing along,\nJoin our happy animal song! 🎉",
+    "lyra_prompt": "Create an original cheerful animal guessing sing-along song for children ages 3–8. Theme: Guessing farm animals by their sound (Mooing cow, Oinking piglet). Style: Playful acoustic farm melody, lively banjo, ukulele, clapping, animal call-and-response, warm cheerful female vocals. Tempo: 120 BPM. Duration: ~35 to 45 seconds.",
+    "funnel_target_id": "H35xKrvLQEw",
+    "scenes": [
+      {
+        "scene_id": "act1_listen_hook",
+        "section": "Barnaby Listening Behind Haystack",
+        "lyric_display": "Listen close, what do you hear?\\nSomeone's hiding very near! 🌾",
+        "target_duration_pct": 0.25,
+        "veo_prompt": "Vertical 9:16 3D Pixar cartoon animation. Barnaby Bear in straw hat playfully holding his paw to his ear in front of a big golden cartoon haystack on a sunny farm. Twinkling question marks and sunny lighting."
+      },
+      {
+        "scene_id": "act2_moo_cow_reveal",
+        "section": "Cute Cow Jumps Out",
+        "lyric_display": "Moo moo moo! Who can it be?\\nA spotted cow behind the tree! 🐮",
+        "target_duration_pct": 0.25,
+        "veo_prompt": "Vertical 9:16 3D Pixar cartoon animation. An adorable chubby black-and-white cartoon cow with a pink snout pops out from behind a sunflower bush, nodding and smiling joyfully. 4k CGI."
+      },
+      {
+        "scene_id": "act3_oink_piglet_reveal",
+        "section": "Happy Piglet in Puddle",
+        "lyric_display": "Oink oink oink! A piglet pink!\\nSplashing faster than a wink! 🐷",
+        "target_duration_pct": 0.25,
+        "veo_prompt": "Vertical 9:16 3D Pixar cartoon animation. A cute chubby pink piglet wearing little yellow rubber boots splashes joyfully in a clean cartoon puddle, giggling with delight. 3D Pixar style."
+      },
+      {
+        "scene_id": "act4_animal_dance",
+        "section": "Animal Dance Celebration",
+        "lyric_display": "Clap your hands and sing along,\\nJoin our happy animal song! 🎉🔔",
+        "target_duration_pct": 0.25,
+        "veo_prompt": "Vertical 9:16 3D Pixar cartoon animation. Barnaby Bear, the spotted cow, and the pink piglet dancing together in a circle in the sunny farmyard with floating musical notes and confetti. Cheerful ending."
+      }
+    ]
+  }
+]

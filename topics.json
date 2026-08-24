@@ -1,0 +1,328 @@
+[
+  {
+    "id": "farm_animals_counting_123",
+    "title": "123 Farm Animals! \ud83d\ude9c\ud83d\udc2e Counting 1 to 10 Sing-Along for Kids",
+    "status": "published",
+    "scheduled_date": "2026-08-24",
+    "category_id": "27",
+    "description": "Welcome to ToodleToons Kids! \ud83d\ude9c\ud83d\udc2e\n\nJoin Barnaby the Bear and Bella Bunny on a magical 2-3 minute counting sing-along adventure at the sunny cartoon farm! Count from 1 to 10 with jumping cows, trotting horses, fluffy sheep, happy piglets, waddling ducks, and dancing chicks!\n\n\ud83c\udfb5 CHAPTERS & COUNTING:\n00:00 - ToodleToons Animated Brand Intro \ud83c\udf1f\n00:10 - Welcome to the Sunny Farm \ud83d\ude9c\n00:22 - 1 Big Red Tractor & 2 Mooing Cows \ud83d\udc2e\n00:34 - 3 Trotting Horses \ud83d\udc34\n00:46 - Count Along With Me! (Chorus) \ud83c\udfb5\n01:06 - 4 Fluffy Sheep & 5 Pink Piglets \ud83d\udc37\n01:26 - 6 Busy Hens \ud83d\udc14\n01:38 - Happy Farm Sing-Along (Chorus) \ud83c\udfb6\n01:50 - 7 Climbing Goats & 8 Waddling Ducks \ud83e\udd86\n02:00 - 9 White Geese & 10 Fluffy Chicks \ud83d\udc25\n02:14 - 10 to 1 Big Countdown! \ud83d\udd1f\n02:26 - Farm Animals Grand Celebration! \ud83c\udf89\n02:40 - ToodleToons Subscribe & Bell Outro \ud83d\udd14\n\n\ud83d\udd14 Subscribe to ToodleToons Kids for daily animated sing-alongs, nursery rhymes, and preschool fun!\n\n#countingforkids #farmanimals #123count #preschool #kidsvideo #cartoon #animation #cocomelon #singalong #toodletoons",
+    "tags": [
+      "counting for kids",
+      "farm animals song",
+      "123 counting",
+      "toddler learning",
+      "nursery rhymes",
+      "educational",
+      "3d animation",
+      "toodletoons",
+      "cocomelon",
+      "kids songs",
+      "learn to count"
+    ],
+    "scenes": [
+      {
+        "id": "scene_01_intro",
+        "scene_num": 1,
+        "start_time": 0.0,
+        "end_time": 6.0,
+        "lyric_segment": "[Instrumental Intro]",
+        "counted_number": null,
+        "animal_or_subject": "Barnaby the Bear and Bella Bunny",
+        "action": "Barnaby Bear and Bella Bunny wave happily while running toward the camera onto a picturesque farm.",
+        "veo_prompt": "A high-end 3D Pixar-style CGI animated shot of a bright sunny day on a colorful farm. Barnaby, a friendly brown bear wearing blue denim overalls and a yellow straw hat, and Bella Bunny, a cheerful white rabbit with long floppy ears wearing a bright yellow dress, skip forward towards the camera with outstretched arms, waving joyfully. In the background, a iconic red barn, rolling green meadows, and bright yellow sunflowers bloom under a vibrant blue sky with fluffy white clouds. Soft warm lighting, smooth rounded character design, cinematic depth of field."
+      },
+      {
+        "id": "scene_02_intro_farm",
+        "scene_num": 2,
+        "start_time": 6.0,
+        "end_time": 12.0,
+        "lyric_segment": "[Instrumental Intro]",
+        "counted_number": null,
+        "animal_or_subject": "Barnaby the Bear and Bella Bunny",
+        "action": "Barnaby points enthusiastically to the farm while Bella twirls around with excitement.",
+        "veo_prompt": "Vibrant 3D Disney-Pixar style CGI animation. Barnaby Bear turns to point with a big smile toward a wooden archway that says welcome to the farm, while Bella Bunny gracefully twirls on the bright green grass, her soft yellow dress fluttering. Golden sunlight filters through green tree leaves, casting gentle play of light. Ultra-clean textures, vivid saturated colors, bouncy lively animation."
+      },
+      {
+        "id": "scene_03_tractor",
+        "scene_num": 3,
+        "start_time": 12.0,
+        "end_time": 18.0,
+        "lyric_segment": "One little red tractor rolling by,",
+        "counted_number": 1,
+        "animal_or_subject": "Red Tractor",
+        "action": "Exactly ONE shiny red tractor rolls merrily along a dirt path, puffing soft cartoon smoke rings.",
+        "veo_prompt": "3D Pixar cartoon style. Exactly ONE friendly, cute red tractor with big cartoon eyes on its windshield rolls down a winding dirt path in a sunny meadow. Barnaby Bear sits proudly in the driver seat, waving one paw cheerfully. Soft smoke rings puff rhythmically from the exhaust pipe. Lush green grass and blooming red flowers line the path under bright sunlight."
+      },
+      {
+        "id": "scene_04_cows",
+        "scene_num": 4,
+        "start_time": 18.0,
+        "end_time": 24.0,
+        "lyric_segment": "Two happy cows reaching for the sky.",
+        "counted_number": 2,
+        "animal_or_subject": "Cows",
+        "action": "Exactly TWO cute black-and-white cows stand on hind legs and stretch their hooves upward playfully.",
+        "veo_prompt": "3D Pixar-style CGI animation. Exactly TWO happy black-and-white spotted cows stand side-by-side on a lush green lawn, reaching their front hooves up towards the sunny blue sky in a joyful pose. Bella Bunny stands between them, jumping up and down happily. The classic red barn with white trim sits prominently in the warm background under bright sunshine."
+      },
+      {
+        "id": "scene_05_horses",
+        "scene_num": 5,
+        "start_time": 24.0,
+        "end_time": 30.0,
+        "lyric_segment": "Three brown horses trotting in a line,",
+        "counted_number": 3,
+        "animal_or_subject": "Horses",
+        "action": "Exactly THREE brown horses trot smoothly in a single file line behind a white wooden fence.",
+        "veo_prompt": "Vibrant 3D Pixar animated scene. Exactly THREE friendly chestnut brown horses with soft dark manes trot in a perfect single file line along a rustic white picket fence. Their tails swish happily in rhythm. Barnaby Bear walks alongside them holding his straw hat in high spirits. Sunny farm setting with bright green rolling hills."
+      },
+      {
+        "id": "scene_06_dance_fun",
+        "scene_num": 6,
+        "start_time": 30.0,
+        "end_time": 36.0,
+        "lyric_segment": "Counting animals is so much fun, it's fine!",
+        "counted_number": null,
+        "animal_or_subject": "Barnaby and Bella",
+        "action": "Barnaby and Bella do a synchronized silly dance together in front of the farm gates.",
+        "veo_prompt": "3D Disney-Pixar cartoon style. Barnaby Bear and Bella Bunny do a cheerful synchronized side-step dance on the farm path, laughing and clapping their hands. Sunlight creates warm rim lighting on their soft fur. In the background, green fields and yellow buttercups create a warm and inviting atmosphere."
+      },
+      {
+        "id": "scene_07_chorus_1",
+        "scene_num": 7,
+        "start_time": 36.0,
+        "end_time": 42.0,
+        "lyric_segment": "One two three, count along with me!",
+        "counted_number": null,
+        "animal_or_subject": "Barnaby and Bella",
+        "action": "Barnaby and Bella skip holding hands toward the camera while clapping.",
+        "veo_prompt": "3D Pixar CGI animation. Barnaby Bear and Bella Bunny hold hands and skip merrily straight toward the camera along a sunlit garden path. They smile widely, singing along. Colorful butterflies flutter around them in the air. Soft studio-quality lighting, smooth action, ultra-clean aesthetic."
+      },
+      {
+        "id": "scene_08_chorus_2",
+        "scene_num": 8,
+        "start_time": 42.0,
+        "end_time": 48.0,
+        "lyric_segment": "One two three, happy on the farm we'll be!",
+        "counted_number": null,
+        "animal_or_subject": "Farm overview with hosts",
+        "action": "Bella twirls in the foreground while the red tractor and cows sway to the rhythm behind her.",
+        "veo_prompt": "Vibrant 3D Pixar animated wide shot. Bella Bunny twirls in the center of a grassy yard, her yellow dress spinning. In the background, the red tractor bobbles rhythmically and two spotted cows sway side-to-side in sync with the song beat. Sunny clear sky with oversized friendly cartoon clouds."
+      },
+      {
+        "id": "scene_09_chorus_3",
+        "scene_num": 9,
+        "start_time": 48.0,
+        "end_time": 54.0,
+        "lyric_segment": "With a moo and a neigh and a barn full of fun,",
+        "counted_number": null,
+        "animal_or_subject": "Barnaby and farm background",
+        "action": "Barnaby cup his paws around his mouth and makes silly calling gestures toward the big red barn.",
+        "veo_prompt": "3D Pixar animated medium shot. Barnaby Bear cupping his paws around his mouth, playfully shouting with joy towards a large traditional red farm barn with its big doors wide open, revealing colorful balloons inside. Warm golden sunlight, vibrant colors, expressive facial animations."
+      },
+      {
+        "id": "scene_10_sheep",
+        "scene_num": 10,
+        "start_time": 54.0,
+        "end_time": 60.0,
+        "lyric_segment": "Four fluffy sheep, fleece white as snow,",
+        "counted_number": 4,
+        "animal_or_subject": "Sheep",
+        "action": "Exactly FOUR fluffy white sheep leap joyfully over a small green hillock in sequence.",
+        "veo_prompt": "3D Disney-Pixar style animation. Exactly FOUR adorable, ultra-fluffy white sheep with round cloud-like fleece leap happily one after another over a grassy green mound. Bella Bunny watches nearby, clapping her hands gently. Bright daylight, saturated colors, soft cloth textures."
+      },
+      {
+        "id": "scene_11_piglets",
+        "scene_num": 11,
+        "start_time": 60.0,
+        "end_time": 66.0,
+        "lyric_segment": "Five pink piglets playing in a row.",
+        "counted_number": 5,
+        "animal_or_subject": "Piglets",
+        "action": "Exactly FIVE cute pink piglets waddle in a straight row across a patch of green grass.",
+        "veo_prompt": "3D Pixar cartoon style. Exactly FIVE tiny pink piglets with curly tails walk in a neat, straight single-file row along a garden path, wiggling their snouts happily. Barnaby Bear kneels down beside them, chuckling and tipping his straw hat. Sunny farm backdrop with yellow daisies."
+      },
+      {
+        "id": "scene_12_hens",
+        "scene_num": 12,
+        "start_time": 66.0,
+        "end_time": 72.0,
+        "lyric_segment": "Six busy hens scratching in the dirt,",
+        "counted_number": 6,
+        "animal_or_subject": "Hens",
+        "action": "Exactly SIX brown hens scratch and peck playfully at the ground inside a cozy coop yard.",
+        "veo_prompt": "Vibrant 3D Pixar style shot. Exactly SIX plump brown hens peck rhythmically at golden dirt inside a clean farmyard enclosure. Bella Bunny kneels nearby, gently scattering grain from a small basket. Bright morning sunlight highlights feather detail and crisp textures."
+      },
+      {
+        "id": "scene_13_alert_hens",
+        "scene_num": 13,
+        "start_time": 72.0,
+        "end_time": 78.0,
+        "lyric_segment": "Watch them go, they're so alert!",
+        "counted_number": null,
+        "animal_or_subject": "Hens and Barnaby",
+        "action": "The hens turn together swiftly with cartoon alert eyes, then flap their wings up cheerfully.",
+        "veo_prompt": "3D Pixar CGI animation. The hens perk up their heads simultaneously with cute exaggerated wide eyes and flap their wings merrily. Barnaby Bear gasps playfully with a big grin and does a little tap-dance step beside them. Bright cheerful atmosphere, dynamic character movement."
+      },
+      {
+        "id": "scene_14_chorus_2_1",
+        "scene_num": 14,
+        "start_time": 78.0,
+        "end_time": 84.0,
+        "lyric_segment": "One two three, count along with me!",
+        "counted_number": null,
+        "animal_or_subject": "Barnaby and Bella",
+        "action": "Barnaby and Bella do a marching step across the frame with hands on hips.",
+        "veo_prompt": "3D Pixar animation style. Barnaby Bear and Bella Bunny march happily side-by-side across a paved farm courtyard, lifting their knees high in a lively parade step. Soft sunny day, golden rays filtering down, surrounded by blooming sunflowers and wooden fences."
+      },
+      {
+        "id": "scene_15_chorus_2_2",
+        "scene_num": 15,
+        "start_time": 84.0,
+        "end_time": 90.0,
+        "lyric_segment": "One two three, happy on the farm we'll be!",
+        "counted_number": null,
+        "animal_or_subject": "Piglets and Sheep",
+        "action": "The four sheep and five piglets play around a pristine blue water fountain in the farm center.",
+        "veo_prompt": "Vibrant 3D Disney-Pixar style shot. In a sunlit courtyard, fluffy white sheep and small pink piglets play happily around a stone water fountain, splashing sparkling water droplets into the air. High detail CGI liquid effects, ultra-clean vibrant setting."
+      },
+      {
+        "id": "scene_16_chorus_2_3",
+        "scene_num": 16,
+        "start_time": 90.0,
+        "end_time": 96.0,
+        "lyric_segment": "With a moo and a neigh and a barn full of fun,",
+        "counted_number": null,
+        "animal_or_subject": "Bella and Barnaby",
+        "action": "Bella spins Barnaby around in a playful square dance step near the red barn.",
+        "veo_prompt": "3D Pixar character animation. Bella Bunny spins Barnaby Bear around by his paw in a joyful country dance move right outside the red barn doors. Colorful bunting flags hang overhead across the barn roof. Bright, warm lighting and dynamic camera motion."
+      },
+      {
+        "id": "scene_17_goats",
+        "scene_num": 17,
+        "start_time": 96.0,
+        "end_time": 102.0,
+        "lyric_segment": "Seven little goats climbing on a stack,",
+        "counted_number": 7,
+        "animal_or_subject": "Goats",
+        "action": "Exactly SEVEN energetic baby goats hop up onto a neat pyramid stack of golden hay bales.",
+        "veo_prompt": "3D Pixar CGI animation. Exactly SEVEN cute white and brown baby goats climb and hop up onto a stack of neatly arranged golden hay bales. Barnaby Bear stands beside the hay stack, cheering them on with his arms raised. Clear blue sky, bright afternoon lighting."
+      },
+      {
+        "id": "scene_18_ducks",
+        "scene_num": 18,
+        "start_time": 102.0,
+        "end_time": 108.0,
+        "lyric_segment": "Eight big ducks waddling quack, quack, quack!",
+        "counted_number": 8,
+        "animal_or_subject": "Ducks",
+        "action": "Exactly EIGHT yellow ducks waddle in single file toward a sparkling pond, opening their beaks to quack.",
+        "veo_prompt": "Vibrant 3D Pixar animated scene. Exactly EIGHT cute bright yellow ducks waddle in a rhythmic single-file line down a grassy slope into a sparkling clean pond. Bella Bunny sits on the pond edge swinging her feet, laughing and waving to them. Sun glinting off the clear blue water."
+      },
+      {
+        "id": "scene_19_geese",
+        "scene_num": 19,
+        "start_time": 108.0,
+        "end_time": 114.0,
+        "lyric_segment": "Nine white geese hissing at the gate,",
+        "counted_number": 9,
+        "animal_or_subject": "Geese",
+        "action": "Exactly NINE elegant white geese stand by a wooden gate, gently flapping their wings.",
+        "veo_prompt": "3D Pixar CGI character shot. Exactly NINE graceful white geese stand in a group by a wooden farm gate, softly flapping their white wings and swaying their long necks playfully. Barnaby Bear gently opens the gate for them with a friendly nod. Warm afternoon sun setting the scene in golden light."
+      },
+      {
+        "id": "scene_20_chicks",
+        "scene_num": 20,
+        "start_time": 114.0,
+        "end_time": 120.0,
+        "lyric_segment": "Ten yellow chicks, oh they're great!",
+        "counted_number": 10,
+        "animal_or_subject": "Chicks",
+        "action": "Exactly TEN tiny round yellow fluffy chicks hop happily around Bella Bunny's feet.",
+        "veo_prompt": "3D Pixar-style closeup CGI shot. Exactly TEN tiny, extremely cute round yellow chicks bounce and peck around Bella Bunny's yellow shoes on lush soft grass. Bella leans down gently, offering a palm full of tiny seed grains. Ultra-soft fluff render, bright sunny morning light."
+      },
+      {
+        "id": "scene_21_countdown",
+        "scene_num": 21,
+        "start_time": 120.0,
+        "end_time": 126.0,
+        "lyric_segment": "Ten! Nine! Eight! Seven! Six! Five! Four! Three! Two! One!",
+        "counted_number": null,
+        "animal_or_subject": "All farm animals",
+        "action": "A large wide shot of all farm animals bouncing up and down in joy as Barnaby and Bella lead the celebration.",
+        "veo_prompt": "Dynamic 3D Pixar animated wide scene. Barnaby Bear and Bella Bunny jump up and down in front of a giant festive crowd of farm animals\u2014cows, sheep, piglets, ducks, chicks\u2014all bouncing with excitement under a bright banner. Golden daylight, vibrant party confetti floating softly down."
+      },
+      {
+        "id": "scene_22_group_parade",
+        "scene_num": 22,
+        "start_time": 126.0,
+        "end_time": 132.0,
+        "lyric_segment": "Ten farm friends, now the counting is done!",
+        "counted_number": null,
+        "animal_or_subject": "Parade of animals",
+        "action": "Barnaby drives the red tractor leading a parade of all animals around the red barn.",
+        "veo_prompt": "3D Disney-Pixar style animation. Barnaby Bear drives the shiny red tractor leading a merry parade of farm animals walking and dancing around the iconic red barn. Bella Bunny sits on top of a hay bale in the trailer waving a tiny flag. Vibrant colors, sweeping camera shot."
+      },
+      {
+        "id": "scene_23_celebration",
+        "scene_num": 23,
+        "start_time": 132.0,
+        "end_time": 138.0,
+        "lyric_segment": "We counted them all, one to ten!",
+        "counted_number": null,
+        "animal_or_subject": "Barnaby and Bella high-five",
+        "action": "Barnaby and Bella perform an enthusiastic high-five while jumping in the air.",
+        "veo_prompt": "3D Pixar style character shot. Barnaby Bear and Bella Bunny do a joyful high-five mid-air in front of the farm gate under glowing sunset colors. Sparkles of light accentuate their high-five. Soft warm sunset lighting casting a golden hue over the entire farm."
+      },
+      {
+        "id": "scene_24_go_home",
+        "scene_num": 24,
+        "start_time": 138.0,
+        "end_time": 144.0,
+        "lyric_segment": "Let's go home now, and then we'll do it all over again!",
+        "counted_number": null,
+        "animal_or_subject": "Barnaby and Bella walking away",
+        "action": "Barnaby and Bella walk arm-in-arm down a cozy path toward a warm farm cottage at sunset.",
+        "veo_prompt": "3D Pixar animated scene. Barnaby Bear and Bella Bunny walk arm-in-arm away from camera down a winding flower-lined dirt path towards a cozy farm cottage. Gorgeous warm orange and pink sunset sky with soft glowing clouds. Beautiful cinematic lighting."
+      },
+      {
+        "id": "scene_25_bye_bye",
+        "scene_num": 25,
+        "start_time": 144.0,
+        "end_time": 150.0,
+        "lyric_segment": "Bye bye farm! (Bye bye!) See you soon! (See you soon!)",
+        "counted_number": null,
+        "animal_or_subject": "Barnaby and Bella waving",
+        "action": "Barnaby and Bella turn back to the camera, waving two hands warmly goodbye.",
+        "veo_prompt": "3D Pixar character closeup. Barnaby Bear adjusts his straw hat and waves both paws enthusiastically at the camera. Next to him, Bella Bunny blows a gentle kiss and waves with a big sweet smile. Sunset ambient glow softly illuminating their soft cute faces."
+      },
+      {
+        "id": "scene_26_outro_finish",
+        "scene_num": 26,
+        "start_time": 150.0,
+        "end_time": 156.0,
+        "lyric_segment": "[Instrumental Outro Fade]",
+        "counted_number": null,
+        "animal_or_subject": "Final group bow",
+        "action": "Barnaby, Bella, and animal friends gather for a final joyful freeze-frame bow.",
+        "veo_prompt": "Vibrant 3D Pixar animated final shot. Barnaby Bear, Bella Bunny, and all farm animal friends assemble in a cute semi-circle in front of the red barn under a warm sunset sky. They all bow together cheerfully and strike a final pose, smiling brightly at the camera as the scene softly holds. High polish, masterpiece CGI quality."
+      }
+    ],
+    "published_video_id": "IUPmvEN_HQI",
+    "published_at": "2026-08-24T07:39:08"
+  },
+  {
+    "id": "brave_blue_train_adventure",
+    "title": "The Brave Blue Train's Big Island Adventure! \ud83d\ude82\u2b50 Storytime Cartoon",
+    "status": "queued",
+    "scheduled_date": "2026-08-25",
+    "category_id": "27",
+    "description": "Choo choo! Join Toby the Blue Train on a magical 2-3 minute adventure across Rainbow Island! \ud83d\ude82\ud83c\udf08",
+    "tags": [
+      "train cartoon",
+      "kids story",
+      "toddler adventure",
+      "animation",
+      "toodletoons"
+    ]
+  }
+]

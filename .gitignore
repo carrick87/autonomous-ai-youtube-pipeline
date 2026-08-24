@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+*.log
+
+# OAuth & Authentication Secrets
+client_secrets.json
+*.pickle
+*.token
+*.env
+.env*
+
+# Generated & Intermediate Video/Audio Outputs
+*.mp4
+*.mp3
+*.wav
+*.avi
+*.mov
+projects/
+media/
+temp_*
+test_*
+
+# OS artifacts
+.DS_Store
+Thumbs.db
